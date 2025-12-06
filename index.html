@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded" />
+    <title>ToDo App</title>
+    <style>
+        .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+</head>
+<body> 
+    <h1>ToDo App</h1>
+    <div class="wrapper">
+        <form>
+            <input type="text" id="todo-input" placeholder="Add a new task..." autocomplete="off" />
+            <button id="add-button">Add Task</button>
+        </form>
+        <ul id="todo-list">
+            <li class="todo">
+                <input type="checkbox" id="todo-1" />
+                <label for="todo-1" class="custome-checkbox">
+                <span class="material-symbols-outlined">
+                    check
+                </span>
+                </label>
+                <label for="todo-1" class="todo-text">
+                    Sample Task 1
+                </label>
+                <button class="delete-button">
+                <span class="material-symbols-outlined">
+                    delete
+                </span>
+                </button>
+            </li>
+            <li class="todo">
+                <input type="checkbox" id="todo-2" />
+                <label for="todo-2" class="custome-checkbox">
+                <span class="material-symbols-outlined">
+                    check
+                </span>
+                </label>
+                <label for="todo-2" class="todo-text">
+                    Sample Task 2
+                </label>
+                <button class="delete-button">
+                <span class="material-symbols-outlined">
+                    delete
+                </span>
+                </button>
+            </li>
+            <li class="todo">
+                <input type="checkbox" id="todo-3" />
+                <label for="todo-3" class="custome-checkbox">
+                <span class="material-symbols-outlined">
+                    check
+                </span>
+                </label>
+                <label for="todo-3" class="todo-text">
+                    Sample Task 3
+                </label>
+                <button class="delete-button">
+                <span class="material-symbols-outlined">
+                    delete
+                </span>
+                </button>
+            </li>
+            <li class="todo">
+                <input type="checkbox" id="todo-4" />
+                <label for="todo-4" class="custome-checkbox">
+                <span class="material-symbols-outlined">
+                    check
+                </span>
+                </label>
+                <label for="todo-4" class="todo-text">
+                    Sample Task 4
+                </label>
+                <button class="delete-button">
+                <span class="material-symbols-outlined">
+                    delete
+                </span>
+                </button>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
